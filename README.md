@@ -23,5 +23,5 @@ cargo test
 To execute, run:
 
 ```bash
-cargo run  --release --bin=dismem examples/dismem_racks/nodes.csv examples/dismem_racks/connections.csv examples/dismem_racks/tiny.jobs
+cargo run  --release --bin=compsim -- --nodeDefinitionsFile examples/dismem_racks/nodes.csv --nodeConnectionsFile examples/dismem_racks/connections.csv --jobFactoryFile examples/dismem_racks/tiny.jobs
 ```
